@@ -1,0 +1,17 @@
+# Ambiente locale e output
+python/
+output/
+__pycache__/
+*.pyc
+*.lnk
+settings.json
+
+# Modelli pesanti e file audio (non caricare su GitHub)
+*.ckpt
+*.onnx
+*.pth
+*.th
+*.flac
+*.wav
+*.mp3
+*.m4a
