@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="logo.svg" alt="Audio Separator GUI" width="400">
+</p>
+
 # Audio Separator GUI (Local High-Fidelity)
 
 Interfaccia grafica dark-mode locale per **audio-separator**, progettata per ottenere la massima qualita nella separazione di tracce audio (Voce, Strumentale, Basso, Batteria, Chitarra, Piano) su Windows con supporto CPU (Ryzen / RAM) e GPU AMD (DirectML).
